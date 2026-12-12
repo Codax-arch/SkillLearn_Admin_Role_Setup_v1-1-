@@ -1,0 +1,30 @@
+{
+  "id": "./dashboard.html?openAI=1",
+  "name": "SL AI — SkillLearn Assistant",
+  "short_name": "SL AI",
+  "description": "Your SkillLearn learning assistant in a separate desktop app window.",
+  "start_url": "./dashboard.html?openAI=1&source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0B1020",
+  "theme_color": "#0A1020",
+  "icons": [
+    {
+      "src": "sl-ai-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "sl-ai-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

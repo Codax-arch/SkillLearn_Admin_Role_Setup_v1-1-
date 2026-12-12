@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+    <title>Skillearn — Study. Master. Earn. | Create account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script>!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();</script>    <link rel="icon" type="image/png" href="skillearn-logo.png">
+  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body>
+    <div class="auth-future-field" aria-hidden="true">
+      <div class="future-grid"></div>
+      <div class="future-ring future-ring-a"></div>
+      <div class="future-ring future-ring-b"></div>
+      <div class="future-ring future-ring-c"></div>
+      <div class="future-core"><span class="future-solar"></span></div>
+      <div class="future-orbit-nodes">
+        <span class="future-node n1"></span><span class="future-node n2"></span>
+        <span class="future-node n3"></span><span class="future-node n4"></span>
+        <span class="future-node n5"></span><span class="future-node n6"></span>
+        <span class="future-node n7"></span><span class="future-node n8"></span>
+      </div>
+      <div class="future-scan"></div>
+    </div>
+    <section id="signup" class="section auth-section">
+        <div class="auth-card">
+          <div class="auth-brand"><img class="brand-logo" src="skillearn-logo.png" alt=""><b>SkillLearn</b></div>
+          <h2>Create your account</h2>
+          <p>Start building skills that can take you further.</p>
+          <label>Full name<input type="text" name="fullName" placeholder="Your name" autocomplete="name"></label>
+          <label>Username<input type="text" name="username" placeholder="@username" autocomplete="username"></label>
+          <label>Email address <span class="auth-optional">(optional if using phone)</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email"></label>
+          <label>Phone number <span class="auth-optional">(optional if using email)</span><input type="tel" name="phone" inputmode="tel" placeholder="08012345678" autocomplete="tel"></label>
+          <label>Password<input id="signupPassword" type="password" placeholder="Create a password" autocomplete="new-password" minlength="6" required></label>
+          <label>Confirm password<input id="signupConfirmPassword" type="password" placeholder="Enter the same password again" autocomplete="new-password" minlength="6" required></label>
+          <button id="signupButton" class="btn btn-primary full" type="button">Create account</button>
+          <small>By continuing, you agree to Skillearn's <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</small>
+          <p class="small-note">Already have an account?</p>
+          <a class="new" href="./signin.html">Sign in</a>
+        </div>
+      </section>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>

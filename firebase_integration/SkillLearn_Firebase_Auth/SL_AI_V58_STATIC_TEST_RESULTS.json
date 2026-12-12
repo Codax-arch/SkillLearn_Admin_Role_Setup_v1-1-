@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "name": "SL AI is integrated into the existing authenticated app shell",
+      "result": "PASS"
+    },
+    {
+      "name": "Per-account saved conversations and legacy history migration exist",
+      "result": "PASS"
+    },
+    {
+      "name": "New Chat, recent history, search, restore and delete controls are wired",
+      "result": "PASS"
+    },
+    {
+      "name": "Submission has a duplicate-request lock and Enter handling",
+      "result": "PASS"
+    },
+    {
+      "name": "Processing, error and retry states are tied to request lifecycle",
+      "result": "PASS"
+    },
+    {
+      "name": "No fake AI answer is returned when the provider is missing",
+      "result": "PASS"
+    },
+    {
+      "name": "Images, Schedule and Library states are present and honest",
+      "result": "PASS"
+    },
+    {
+      "name": "Responsive sidebar drawer, safe-area composer and reduced-motion rules exist",
+      "result": "PASS"
+    },
+    {
+      "name": "Course catalogue and existing app entry points remain in source",
+      "result": "PASS"
+    },
+    {
+      "name": "Local HTML script/style/image references resolve",
+      "result": "PASS"
+    },
+    {
+      "name": "AI launcher is labelled AI and opens a non-blocking popup by default",
+      "result": "PASS"
+    },
+    {
+      "name": "Installable AI desktop PWA has a valid manifest, service worker and launch route",
+      "result": "PASS"
+    },
+    {
+      "name": "Compact popup exposes only image, file, voice and send controls; full tools remain in expanded workspace",
+      "result": "PASS"
+    },
+    {
+      "name": "Popup layers above navigation and animated background respects reduced motion",
+      "result": "PASS"
+    },
+    {
+      "name": "Compact popup has an animated plus-menu for image, file, and voice tools",
+      "result": "PASS"
+    },
+    {
+      "name": "Compact popup supports bounded edge and corner resizing with a minimum usable size",
+      "result": "PASS"
+    },
+    {
+      "name": "Popup resizing and fullscreen transitions are animated and honor reduced-motion preferences",
+      "result": "PASS"
+    }
+  ],
+  "passed": 17,
+  "total": 17
+}

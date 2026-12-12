@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Skillearn — Study. Master. Earn.">
+  <title>Skillearn — Study. Master. Earn.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script>!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();</script>
+<script>
+(function(){
+  try {
+    var logged=localStorage.getItem('skillearn_logged_in')==='true';
+    var active=(localStorage.getItem('skillearn_active_account')||'').toLowerCase();
+    var accounts=JSON.parse(localStorage.getItem('skillearn_accounts')||'{}');
+    if(logged && active && accounts[active]) window.location.replace('dashboard.html');
+  } catch(e){}
+})();
+</script>    <link rel="icon" type="image/png" href="skillearn-logo.png">
+  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body data-page="public-home">
+
+  <!-- ========= TOP BAR ========= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fa-solid fa-rocket" aria-hidden="true"></i> Build practical skills. Become job-ready.</span>
+      <a href="#challenges">Explore challenges <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <!-- ========= HEADER ========= -->
+  <header class="header" data-site-header></header>
+
+  <main>
+
+    <!-- ========= HERO ========= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> The learner-to-professional platform</div>
+          <h1>Learn skills.<br><em>Master</em> them.<br><strong>Earn from them.</strong></h1>
+          <p class="hero-text">
+            Skillearn helps you learn valuable real-world skills, prove what you can do
+            through practical challenges, and build a professional profile employers and clients can trust.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="#courses">Start learning <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-white btn-large" href="#how-it-works">See how it works</a>
+          </div>
+          <div class="trust-row">
+            <div class="avatar-stack">
+              <span>JD</span><span>AM</span><span>KO</span><span>+</span>
+            </div>
+            <div><b>12,000+</b><small>learners building skills</small></div>
+            <div class="trust-line"></div>
+            <div><b>9</b><small>career skill paths</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="dashboard-preview">
+            <div class="preview-head">
+              <div>
+                <span class="mini-label">MY LEARNING</span>
+                <h3>Good morning, Alex <i class="fa-solid fa-hand" aria-hidden="true"></i></h3>
+              </div>
+              <div class="level-pill">LEVEL 12 · 4,280 XP</div>
+            </div>
+            <div class="progress-card">
+              <div class="progress-top">
+                <span>Web Development</span><b>68%</b>
+              </div>
+              <div class="progress-track"><i style="width:68%"></i></div>
+              <div class="progress-bottom"><span>14 of 21 lessons</span><span>Continue <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></div>
+            </div>
+            <div class="preview-grid">
+              <div class="preview-stat"><span><i class="fa-solid fa-fire" aria-hidden="true"></i></span><b>12 day</b><small>learning streak</small></div>
+              <div class="preview-stat"><span><i class="fa-solid fa-check" aria-hidden="true"></i></span><b>7</b><small>projects completed</small></div>
+              <div class="preview-stat"><span><i class="fa-solid fa-trophy" aria-hidden="true"></i></span><b>Gold</b><small>current rank</small></div>
+            </div>
+            <div class="challenge-mini">
+              <div class="challenge-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+              <div><small>ACTIVE CHALLENGE</small><b>Build a responsive landing page</b></div>
+              <span class="xp">+500 XP</span>
+            </div>
+          </div>
+          <div class="float-card float-one"><span><i class="fa-solid fa-check" aria-hidden="true"></i></span><div><b>Competency verified</b><small>Frontend Development</small></div></div>
+          <div class="float-card float-two"><span><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></span><div><b>Professional ready</b><small>Portfolio score 92%</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= STATISTICS ========= -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div><strong>12K+</strong><span>Active learners</span></div>
+        <div><strong>80+</strong><span>Practical courses</span></div>
+        <div><strong>350+</strong><span>Real-world challenges</span></div>
+        <div><strong>2,400+</strong><span>Projects completed</span></div>
+        <div><strong>94%</strong><span>Skill confidence rate</span></div>
+      </div>
+    </section>
+
+    <!-- ========= LEARNING PLATFORM ========= -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-kicker">HOW SKILLEARN WORKS</span>
+          <h2 class="dad">Don't just learn. <span>Become capable.</span></h2>
+          <p>Every skill path takes you from beginner knowledge to demonstrable professional ability.</p>
+        </div>
+
+        <div class="path-grid">
+          <article class="path-card">
+            <div class="step">01</div>
+            <div class="path-icon purple"><i class="fa-solid fa-circle-dot" aria-hidden="true"></i></div>
+            <h3>Learn</h3>
+            <p>Follow structured courses with bite-sized lessons, examples, quizzes and guided practice.</p>
+            <span>Courses · Lessons · Quizzes</span>
+          </article>
+          <div class="path-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          <article class="path-card featured">
+            <div class="step">02</div>
+            <div class="path-icon orange"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+            <h3>Master</h3>
+            <p>Prove your ability by solving realistic challenges and submitting projects for assessment.</p>
+            <span>Projects · Assessments · XP</span>
+          </article>
+          <div class="path-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          <article class="path-card">
+            <div class="step">03</div>
+            <div class="path-icon green"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+            <h3>Earn</h3>
+            <p>Turn verified skills into a professional profile, certificates, opportunities and potential income.</p>
+            <span>Profile · Certificate · Opportunities</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= COURSES ========= -->
+    <section id="courses" class="section soft">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <span class="section-kicker">EXPLORE SKILLS</span>
+            <h2>Learn what the real world <span>needs.</span></h2>
+          </div>
+          <a class="text-link" href="#courses">View all courses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="filter-row">
+          <button class="filter active">All skills</button>
+          <button class="filter">Forex & Trading</button>
+          <button class="filter">Graphic Design</button>
+          <button class="filter">Web Development</button>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card">
+            <div class="course-cover forex"><span>FOREX</span><b><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></b></div>
+            <div class="course-body">
+              <div class="course-meta"><span class="tag">Beginner</span><span>8 weeks</span><span><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</span></div>
+              <h3>Forex Trading Foundations</h3>
+              <p>Understand markets, risk management, technical analysis and trading psychology.</p>
+              <div class="course-foot"><span>24 lessons</span><a href="#course-detail">View course <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-cover design"><span>DESIGN</span><b><i class="fa-solid fa-award" aria-hidden="true"></i></b></div>
+            <div class="course-body">
+              <div class="course-meta"><span class="tag">Beginner</span><span>6 weeks</span><span><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span></div>
+              <h3>Graphic Design: Brief to Brand</h3>
+              <p>Learn visual principles, branding, layout and how to deliver professional client work.</p>
+              <div class="course-foot"><span>31 lessons</span><a href="#course-detail">View course <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-cover code"><span>CODE</span><b>&lt;/&gt;</b></div>
+            <div class="course-body">
+              <div class="course-meta"><span class="tag intermediate">Intermediate</span><span>10 weeks</span><span><i class="fa-solid fa-star" aria-hidden="true"></i> 5.0</span></div>
+              <h3>Modern Web Development</h3>
+              <p>Build responsive websites and practical web applications from the ground up.</p>
+              <div class="course-foot"><span>42 lessons</span><a href="#course-detail">View course <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-cover ux"><span>UI / UX</span><b><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></b></div>
+            <div class="course-body">
+              <div class="course-meta"><span class="tag intermediate">Intermediate</span><span>8 weeks</span><span><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</span></div>
+              <h3>UI/UX Design with Figma</h3>
+              <p>Research, wireframe, prototype and design interfaces users actually enjoy.</p>
+              <div class="course-foot"><span>35 lessons</span><a href="#course-detail">View course <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= CHALLENGES ======== -->
+    <section id="challenges" class="section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <span class="section-kicker">PRACTICAL CHALLENGES</span>
+            <h2 class="dad">Practice until your <span>skills show.</span></h2>
+            <p>Realistic briefs designed to simulate the work professionals actually do.</p>
+          </div>
+          <a class="text-link" href="#challenges">Browse challenges <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="challenge-grid">
+          <article class="challenge-card">
+            <div class="challenge-top"><span class="difficulty advanced">ADVANCED</span><b>+800 XP</b></div>
+            <div class="big-icon purple"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></div>
+            <h3>Design a Mobile Banking Dashboard</h3>
+            <p>Create a complete responsive dashboard with transaction history, analytics and intuitive navigation.</p>
+            <div class="challenge-tags"><span>UI/UX</span><span>Figma</span><span>5-7 days</span></div>
+            <a class="btn btn-dark full" href="#submit-project">Start challenge</a>
+          </article>
+
+          <article class="challenge-card">
+            <div class="challenge-top"><span class="difficulty intermediate">INTERMEDIATE</span><b>+500 XP</b></div>
+            <div class="big-icon orange">&lt;/&gt;</div>
+            <h3>Build a Responsive Landing Page</h3>
+            <p>Turn a creative brief into a fast, accessible and responsive landing page using HTML and CSS.</p>
+            <div class="challenge-tags"><span>Web Dev</span><span>HTML/CSS</span><span>3–5 days</span></div>
+            <a class="btn btn-dark full" href="#submit-project">Start challenge</a>
+          </article>
+
+          <article class="challenge-card">
+            <div class="challenge-top"><span class="difficulty advanced">ADVANCED</span><b>+700 XP</b></div>
+            <div class="big-icon green"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></div>
+            <h3>Create a Social Media Campaign</h3>
+            <p>Develop a campaign concept, visual direction and content plan for a fictional brand.</p>
+            <div class="challenge-tags"><span>Marketing</span><span>Design</span><span>4–6 days</span></div>
+            <a class="btn btn-dark full" href="#submit-project">Start challenge</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= DASHBOARD ========= -->
+    <section id="dashboard" class="section dashboard-section">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-kicker">LEARNER DASHBOARD</span>
+          <h2 class="dad">Your progress, <span>at a glance.</span></h2>
+        </div>
+
+        <div class="app-window">
+          <aside class="sidebar">
+            <div class="side-brand">SKILLEARN</div>
+            <a class="side-link active" href="#dashboard"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i> <span>Dashboard</span></a>
+            <a class="side-link" href="#courses"><i class="fa-solid fa-list" aria-hidden="true"></i> <span>My Learning</span></a>
+            <a class="side-link" href="#challenges"><i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>Challenges</span></a>
+            <a class="side-link" href="#professionals"><i class="fa-solid fa-circle-dot" aria-hidden="true"></i> <span>My Profile</span></a>
+            <a class="side-link" href="#certificate"><i class="fa-solid fa-clover" aria-hidden="true"></i> <span>Certificates</span></a>
+            <a class="side-link" href="#leaderboard"><i class="fa-solid fa-crown" aria-hidden="true"></i> <span>Leaderboard</span></a>
+            <div class="side-spacer"></div>
+            <a class="side-link" href="#home"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span>Settings</span></a>
+          </aside>
+
+          <div class="dashboard-main">
+            <div class="dash-top">
+              <div><small>MONDAY, SEPTEMBER 11</small><h3>Welcome back, Alex <i class="fa-solid fa-hand" aria-hidden="true"></i></h3></div>
+              <div class="dash-avatar">A</div>
+            </div>
+            <div class="dash-stats">
+              <div><small>LEARNING STREAK</small><strong>12 <i class="fa-solid fa-fire" aria-hidden="true"></i></strong><span>Best: 18 days</span></div>
+              <div><small>TOTAL XP</small><strong>4,280</strong><span>+320 this week</span></div>
+              <div><small>PROJECTS</small><strong>7</strong><span>2 awaiting review</span></div>
+              <div><small>RANK</small><strong>#24</strong><span><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> 8 this month</span></div>
+            </div>
+
+            <div class="dash-content">
+              <div class="learning-panel">
+                <div class="panel-title"><h4>Continue learning</h4><a href="#courses">View all</a></div>
+                <div class="learning-item">
+                  <div class="lesson-icon code"><i class="fa-solid fa-command" aria-hidden="true"></i></div>
+                  <div class="lesson-info"><b>Modern Web Development</b><span>Module 4 · JavaScript Fundamentals</span><div class="mini-progress"><i style="width:68%"></i></div></div>
+                  <strong>68%</strong>
+                </div>
+                <div class="learning-item">
+                  <div class="lesson-icon design"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                  <div class="lesson-info"><b>Graphic Design: Brief to Brand</b><span>Module 2 · Typography & Layout</span><div class="mini-progress"><i style="width:36%"></i></div></div>
+                  <strong>36%</strong>
+                </div>
+              </div>
+
+              <div class="achievement-panel">
+                <div class="panel-title"><h4>Latest achievement</h4></div>
+                <div class="badge-big"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <b>Consistency Champion</b>
+                <p>Completed learning activities for 10 consecutive days.</p>
+                <span class="xp-badge">+250 XP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= COURSE ========= -->
+    <section id="course-detail" class="section soft">
+      <div class="container course-detail">
+        <div class="course-detail-main">
+          <span class="section-kicker">COURSE PLAYER</span>
+          <h2>Modern Web Development</h2>
+          <p>Build real websites and web applications from fundamentals to deployment.</p>
+          <div class="video-placeholder">
+            <div class="play"><i class="fa-solid fa-play" aria-hidden="true"></i></div>
+            <span>LESSON 14 · 12:48</span>
+            <b>JavaScript: Understanding Functions</b>
+          </div>
+          <div class="lesson-tabs"><b>Overview</b><span>Notes</span><span>Discussion</span><span>Resources</span></div>
+          <div class="lesson-copy">
+            <h3>What you'll learn</h3>
+            <ul>
+              <li>How functions work and when to use them</li>
+              <li>Parameters, arguments and return values</li>
+              <li>Writing reusable code for real projects</li>
+            </ul>
+            <a class="btn btn-primary" href="#quiz">Mark lesson complete <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <aside class="lesson-sidebar">
+          <div class="lesson-side-head"><b>Course content</b><span>68%</span></div>
+          <div class="course-progress"><i style="width:68%"></i></div>
+          <div class="module"><b>01 · Foundations</b><span><i class="fa-solid fa-check" aria-hidden="true"></i> 6/6</span></div>
+          <div class="module"><b>02 · HTML & CSS</b><span><i class="fa-solid fa-check" aria-hidden="true"></i> 8/8</span></div>
+          <div class="module open"><b>03 · JavaScript</b><span>4/7</span>
+            <a class="current"><i class="fa-solid fa-play" aria-hidden="true"></i> Variables & data types</a>
+            <a class="current"><i class="fa-solid fa-play" aria-hidden="true"></i> Functions <small>NOW</small></a>
+            <a><i class="fa-regular fa-circle" aria-hidden="true"></i> Arrays & objects</a>
+            <a><i class="fa-regular fa-circle" aria-hidden="true"></i> DOM manipulation</a>
+          </div>
+          <div class="module"><b>04 · Projects</b><span>0/5</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========= QUIZ ========== -->
+    <section id="quiz" class="section">
+      <div class="container narrow">
+        <div class="quiz-card">
+          <div class="quiz-head"><span>ASSESSMENT · JAVASCRIPT</span><b>Question 6 of 10</b></div>
+          <div class="quiz-progress"><i style="width:60%"></i></div>
+          <h2>Which keyword is used to declare a block-scoped variable that can be reassigned?</h2>
+          <div class="answers">
+            <label><input type="radio" name="q"> <span>A</span> var</label>
+            <label class="selected"><input type="radio" name="q" checked> <span>B</span> let</label>
+            <label><input type="radio" name="q"> <span>C</span> const</label>
+            <label><input type="radio" name="q"> <span>D</span> static</label>
+          </div>
+          <div class="quiz-foot"><span>Passing score: 70%</span><a class="btn btn-dark" href="#quiz">Submit answer <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= PROJECT SUBMISSION ========= -->
+    <section id="submit-project" class="section soft">
+      <div class="container submission-grid">
+        <div>
+          <span class="section-kicker">PROJECT SUBMISSION</span>
+          <h2>Show us what you can <span>build.</span></h2>
+          <p>Submit practical work, receive professional feedback and grow your competency score.</p>
+          <div class="review-steps">
+            <div><b>01</b><span><strong>Submit</strong> Upload your work and explain your approach.</span></div>
+            <div><b>02</b><span><strong>Review</strong> An assessor checks your work against the rubric.</span></div>
+            <div><b>03</b><span><strong>Verify</strong> Your score contributes to your competency profile.</span></div>
+          </div>
+        </div>
+        <form class="submission-card">
+          <h3>Build a Responsive Landing Page</h3>
+          <label>Project link<input type="url" placeholder="https://your-portfolio.com/project"></label>
+          <label>Short explanation<textarea placeholder="Tell the assessor about your approach..."></textarea></label>
+          <label class="upload"><i class="fa-solid fa-plus" aria-hidden="true"></i> <b>Drop files here</b><small>PDF, ZIP, PNG or JPG · Max 25MB</small><input type="file"></label>
+          <button class="btn btn-primary full" type="button">Submit for review</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========= PROFESSIONAL PROFILE ======== -->
+    <section id="professionals" class="section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <span class="section-kicker">LEARNER <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> PROFESSIONAL</span>
+            <h2 class="dad">Turn progress into a <span>professional identity.</span></h2>
+          </div>
+          <a class="btn btn-dark" href="#professionals">Edit profile</a>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-hero">
+            <div class="profile-avatar">A</div>
+            <div><span class="verified"><i class="fa-solid fa-check" aria-hidden="true"></i> VERIFIED SKILLEARN PROFESSIONAL</span><h3>Alex Morgan</h3><p>Frontend Developer · UI Designer</p></div>
+            <div class="profile-score"><strong>92%</strong><span>Professional readiness</span></div>
+          </div>
+          <div class="profile-body">
+            <div><h4>Verified skills</h4><div class="skill-list"><span>HTML/CSS · Advanced</span><span>JavaScript · Intermediate</span><span>UI Design · Advanced</span><span>Figma · Advanced</span></div></div>
+            <div><h4>Projects</h4><div class="project-list"><span>Banking dashboard <b>94%</b></span><span>Marketing landing page <b>91%</b></span><span>E-commerce UI <b>89%</b></span></div></div>
+            <div><h4>Certificates</h4><div class="certificate-mini"><b>Web Development</b><span>Competency Certificate · 2026</span><a href="#certificate">Verify <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= LEADERBOARD ========= -->
+    <section id="leaderboard" class="section soft">
+      <div class="container leaderboard-layout">
+        <div>
+          <span class="section-kicker">COMMUNITY</span>
+          <h2>Compete. Collaborate.<br><span>Keep improving.</span></h2>
+          <p>Earn XP from lessons, quizzes, challenges and verified projects.</p>
+          <div class="leaderboard-podium">
+            <div class="firsts"><span class="podium-avatar">KO</span><b>Kelvin O.</b><small>9,820 XP</small><strong>2</strong></div>
+            <div class="first"><span class="podium-avatar">AM</span><b>Amaka M.</b><small>10,240 XP</small><strong>1</strong></div>
+            <div class="firsts"><span class="podium-avatar">DO</span><b>Daniel O.</b><small>9,540 XP</small><strong>3</strong></div>
+          </div>
+        </div>
+        <div class="rank-table">
+          <div class="rank-head"><span>RANK</span><span>LEARNER</span><span>LEVEL</span><span>XP</span></div>
+          <div class="rank-row you"><span>#24</span><b><i>AM</i> Alex Morgan <small>YOU</small></b><span>12</span><strong>4,280</strong></div>
+          <div class="rank-row"><span>#25</span><b><i>TI</i> Timi I.</b><span>12</span><strong>4,190</strong></div>
+          <div class="rank-row"><span>#26</span><b><i>FN</i> Favour N.</b><span>11</span><strong>4,080</strong></div>
+          <div class="rank-row"><span>#27</span><b><i>BS</i> Brian S.</b><span>11</span><strong>3,960</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= CERTIFICATE ========= -->
+    <section id="certificate" class="section">
+      <div class="container certificate-layout">
+        <div class="certificate-copy">
+          <span class="section-kicker">VERIFIED CERTIFICATE</span>
+          <h2>A certificate that <span>means something.</span></h2>
+          <p>Certificates are tied to assessed projects, competency scores and a public verification page — not just course completion.</p>
+          <a class="btn btn-primary" href="#certificate">View certificate <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="certificate">
+          <div class="cert-inner">
+            <img class="cert-logo" src="skillearn-logo.png" alt="SkillLearn">
+            <small>SKILLEARN</small>
+            <h3>Certificate of Competency</h3>
+            <p>This certifies that</p>
+            <strong>Alex Morgan</strong>
+            <p>has demonstrated verified competency in</p>
+            <h4>WEB DEVELOPMENT</h4>
+            <div class="cert-details"><span>Score <b>92%</b></span><span>Issued <b>2026</b></span><span>ID <b>SF-WEB-48291</b></span></div>
+            <div class="cert-seal"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= AI ASSISTANT ========= -->
+    <section id="ai" class="section ai-section">
+      <div class="container ai-grid">
+        <div>
+          <span class="section-kicker">AI LEARNING ASSISTANT</span>
+          <h2>Never get stuck <span>learning alone.</span></h2>
+          <p>Ask for explanations, study plans, practice questions, project ideas and feedback whenever you need it.</p>
+          <div class="prompt-chips"><span>Explain this lesson</span><span>Make me a study plan</span><span>Give me a project</span></div>
+        </div>
+        <div class="chat-window">
+          <div class="chat-head"><span class="ai-dot"></span><b>Forge AI</b><small>Learning assistant · Online</small></div>
+          <div class="chat-body">
+            <div class="bubble bot">Hey Alex! <i class="fa-solid fa-hand" aria-hidden="true"></i> What are we working on today?</div>
+            <div class="bubble user">I have 5 hours this week. Help me improve my JavaScript.</div>
+            <div class="bubble bot">Absolutely. I recommend 3 focused sessions: <b>Functions</b> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> <b>DOM</b> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> <b>one practical project</b>. I'll turn that into a schedule for you.</div>
+          </div>
+          <div class="chat-input"><span>Ask Forge AI anything...</span><b><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= INSTRUCTOR ========= -->
+    <section id="instructor" class="section soft">
+      <div class="container instructor-layout">
+        <div>
+          <span class="section-kicker">FOR INSTRUCTORS</span>
+          <h2>Teach. Build a community. <span>Earn.</span></h2>
+          <p>Share practical knowledge with learners and build a course business inside Skillearn.</p>
+          <a class="btn btn-dark" href="#instructor">Instructor workspace <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="instructor-features">
+          <div class="news"><span><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span><b>Course builder</b><small>Create modules, lessons, quizzes and resources.</small></div>
+          <div class="news"><span><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></span><b>Student analytics</b><small>Track completion, assessment and engagement.</small></div>
+          <div class="news"><span>₦</span><b>Earnings</b><small>Monitor course revenue and eligible payouts.</small></div>
+          <div class="news"><span><i class="fa-solid fa-check" aria-hidden="true"></i></span><b>Project review</b><small>Assess learner submissions using rubrics.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= ADMIN ========= -->
+    <section id="admin" class="section">
+      <div class="container">
+        <div class="section-heading split">
+          <div><span class="section-kicker">ADMIN CONTROL CENTER</span><h2>Everything in <span>one place.</span></h2></div>
+          <span class="admin-status"><i class="fa-solid fa-circle" aria-hidden="true"></i> SYSTEM HEALTHY</span>
+        </div>
+        <div class="admin-stats">
+          <div class="news"><small>TOTAL USERS</small><b>12,482</b><span>+14.8%</span></div>
+          <div class="news"><small>ACTIVE COURSES</small><b>84</b><span>+6 this month</span></div>
+          <div class="news"><small>PENDING REVIEWS</small><b>126</b><span>Needs attention</span></div>
+          <div class="news"><small>MONTHLY REVENUE</small><b>₦8.4M</b><span>+21.4%</span></div>
+        </div>
+        <div class="admin-grid">
+          <div class="admin-card"><h4>Platform management</h4><a href="#admin">Users & permissions <span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a><a href="#courses">Courses & categories <span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a><a href="#instructor">Instructor applications <span>18 pending</span></a><a href="#challenges">Challenge moderation <span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a></div>
+          <div class="admin-card"><h4>Recent activity</h4><p><b>Amaka M.</b> completed Web Development</p><p><b>Daniel O.</b> submitted a project</p><p><b>Bright K.</b> applied as instructor</p><p><b>System</b> issued 42 certificates</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= FOOTER ========= -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#home"><img class="brand-logo" src="skillearn-logo.png" alt=""><span>Skill<span>Learn</span></span></a>
+          <p>Study. Master. Earn.<br>Practical skills for a changing world.</p>
+        </div>
+        <div><h4>Learn</h4><a href="#courses">Courses</a><a href="#challenges">Challenges</a><a href="#leaderboard">Leaderboard</a><a href="#certificate">Certificates</a></div>
+        <div><h4>Build with us</h4><a href="#instructor">Instructor</a><a href="#professionals">Professionals</a><a href="#admin">Admin</a></div>
+        <div><h4>Support</h4><a href="#home">Help center</a><a href="#home">Contact</a><a href="#home">Privacy</a><a href="#home">Terms</a></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 Skillearn. All rights reserved.</span><span>Built for people who want to become professionals.</span></div>
+    </footer>
+  </main>
+    <script src="app.js" defer></script>
+</body>
+</html>

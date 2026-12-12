@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="SkillLearn Marketplace — discover skilled professionals and create opportunities from proven ability.">
+  <title>Skillearn — Marketplace</title><link rel="icon" type="image/png" href="skillearn-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script>!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();</script>
+  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body data-page="marketplace">
+  <div class="topbar"><div class="container topbar-inner"><span><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Skills meet opportunity.</span><span>Discover talent. Build your career.</span></div></div>
+  <header class="header" data-site-header></header>
+
+  <main>
+    <section class="marketplace-hero">
+      <div class="container marketplace-hero-grid">
+        <div class="marketplace-hero-copy">
+          <span class="section-kicker">SKILLEARN MARKETPLACE</span>
+          <h1>Turn skills into <span>opportunity.</span></h1>
+          <p>Discover skilled professionals, showcase what you can do, and connect practical ability with real opportunities.</p>
+          <div class="marketplace-search" role="search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" placeholder="Search skills, services or professionals..." aria-label="Search the SkillLearn Marketplace">
+            <button class="btn btn-primary" type="button" data-marketplace-search>Search</button>
+          </div>
+          <div class="marketplace-hero-actions">
+            <a class="btn btn-primary btn-large" href="browse-professionals.html">Explore Professionals <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-white btn-large" href="jobs.html">Explore opportunities</a>
+          </div>
+        </div>
+
+        <div class="marketplace-hero-visual" aria-hidden="true">
+          <div class="marketplace-orbit-card marketplace-orbit-main">
+            <div class="marketplace-orbit-head"><span class="mini-label">SKILL → EVIDENCE → OPPORTUNITY</span><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+            <div class="marketplace-skill-line"><span class="marketplace-skill-icon"><i class="fa-solid fa-pen-nib"></i></span><div><b>Graphic Design</b><small>Portfolio-backed skill</small></div><span class="marketplace-check"><i class="fa-solid fa-check"></i></span></div>
+            <div class="marketplace-skill-line"><span class="marketplace-skill-icon"><i class="fa-solid fa-code"></i></span><div><b>Web Development</b><small>Practical project evidence</small></div><span class="marketplace-check"><i class="fa-solid fa-check"></i></span></div>
+            <div class="marketplace-skill-line"><span class="marketplace-skill-icon"><i class="fa-solid fa-film"></i></span><div><b>Video Editing</b><small>Portfolio and service ready</small></div><span class="marketplace-check"><i class="fa-solid fa-check"></i></span></div>
+          </div>
+          <div class="marketplace-float marketplace-float-one"><span><i class="fa-solid fa-shield-halved"></i></span><div><b>Reviewed skills</b><small>Verification has a defined scope</small></div></div>
+          <div class="marketplace-float marketplace-float-two"><span><i class="fa-solid fa-briefcase"></i></span><div><b>Real opportunities</b><small>Services · Jobs · Projects</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft marketplace-pillars" id="opportunities">
+      <div class="container">
+        <div class="section-heading center"><span class="section-kicker">THE MARKETPLACE</span><h2>One place for <span>skills and opportunity.</span></h2><p>SkillLearn connects the learning journey to the professional world without separating the two experiences.</p></div>
+        <div class="marketplace-action-grid">
+          <article class="marketplace-action-card"><div class="marketplace-action-icon purple"><i class="fa-solid fa-users"></i></div><span class="section-kicker">FOR CLIENTS</span><h3>Find professionals</h3><p>Discover people by skill, service and verified capability. Public profiles show only information intended for professional discovery.</p><a href="browse-professionals.html" class="text-link">Browse professionals <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="marketplace-action-card featured"><div class="marketplace-action-icon orange"><i class="fa-solid fa-bullhorn"></i></div><span class="section-kicker">FOR PROFESSIONALS</span><h3>Advertise your skills</h3><p>Build a professional profile, publish services and present portfolio work that shows what you can actually deliver.</p><a href="service-create.html" class="text-link">Build your professional presence <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="marketplace-action-card"><div class="marketplace-action-icon green"><i class="fa-solid fa-file-signature"></i></div><span class="section-kicker">FOR OPPORTUNITIES</span><h3>Post or find jobs</h3><p>Clients can describe their needs while professionals can discover relevant work and submit focused proposals.</p><a href="#jobs" class="text-link">Explore the job journey <i class="fa-solid fa-arrow-right"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="for-professionals">
+      <div class="container marketplace-professional-banner">
+        <div><span class="section-kicker">YOUR SKILL, YOUR PROFESSIONAL PRESENCE</span><h2>Learning can lead somewhere.</h2><p>Build evidence through SkillLearn, shape it into a portfolio, then use that professional presence to pursue opportunities. External professionals can also join without taking a SkillLearn course first.</p></div>
+        <div class="marketplace-professional-steps"><div><strong>01</strong><span>Build your profile</span></div><div><strong>02</strong><span>Show your portfolio</span></div><div><strong>03</strong><span>Offer services or apply</span></div></div>
+      </div>
+    </section>
+
+    <section class="section"><div class="container"><div class="marketplace-fee-banner"><div><span class="section-kicker">FREE MARKETPLACE ACCESS</span><h3>Join and explore at no upfront marketplace cost.</h3><p>Professionals can create a marketplace presence for free. SkillLearn's 50% platform commission is disclosed in the professional terms before an engagement is accepted. Platform payments will keep transactions on SkillLearn when the secure payment backend is active.</p></div><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div></div></section>
+
+<section class="section" id="jobs">
+      <div class="container marketplace-jobs-panel">
+        <div class="marketplace-jobs-copy"><span class="section-kicker">JOBS & PROPOSALS</span><h2>From opportunity to <span>engagement.</span></h2><p>Job posts, proposals and project records are designed to keep the scope clear from the first enquiry through completion.</p><div class="marketplace-flow"><span>Job post</span><i class="fa-solid fa-arrow-right"></i><span>Proposal</span><i class="fa-solid fa-arrow-right"></i><span>Agreement</span><i class="fa-solid fa-arrow-right"></i><span>Project</span></div></div>
+        <div class="marketplace-jobs-card"><div class="marketplace-jobs-card-icon"><i class="fa-solid fa-list-check"></i></div><h3>Built around clear work</h3><p>Scope, skills, budget, deadlines, deliverables and milestones stay visible as the relationship develops.</p><a class="btn btn-primary" href="jobs.html">See the marketplace model <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <section class="section soft marketplace-trust" id="verification">
+      <div class="container">
+        <div class="section-heading center"><span class="section-kicker">TRUST MATTERS</span><h2>Verification means <span>something specific.</span></h2><p>SkillLearn's verified status is review-based and limited to the skill or category that was assessed. It is not a blanket guarantee of suitability.</p></div>
+        <div class="marketplace-trust-grid"><div><i class="fa-solid fa-file-circle-check"></i><b>Evidence first</b><span>Portfolio work and supporting evidence are reviewed against defined criteria.</span></div><div><i class="fa-solid fa-shield-halved"></i><b>Privacy by default</b><span>Private verification evidence stays away from public professional profiles.</span></div><div><i class="fa-solid fa-scale-balanced"></i><b>Fair access</b><span>External professionals have a route to verification without purchasing a course.</span></div></div>
+      </div>
+    </section>
+  <section class="section marketplace-hub-section"><div class="container"><div class="section-heading center"><span class="section-kicker">MARKETPLACE</span><h2>Your marketplace, <span>organised.</span></h2><p>Start with professionals, then move into work, services, projects, messages and trust without leaving the SkillLearn ecosystem.</p></div><div class="marketplace-hub-grid"><a class="marketplace-hub-card marketplace-hub-featured" href="browse-professionals.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-users"></i></span><div><span class="section-kicker">EXPLORE</span><h3>Explore Professionals</h3><p>Choose a skill category and discover professionals with experience, completed work, ratings and public evidence.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="jobs.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-briefcase"></i></span><div><span class="section-kicker">OPPORTUNITIES</span><h3>Find Work / Post a Job</h3><p>Publish a brief or explore available marketplace opportunities.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="service-create.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-bullhorn"></i></span><div><span class="section-kicker">PROFESSIONALS</span><h3>My Services</h3><p>Advertise your skills and build a professional service presence.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="projects.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-list-check"></i></span><div><span class="section-kicker">WORKSPACE</span><h3>My Marketplace</h3><p>Keep projects, proposals and marketplace work in one place.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="messages.html"><span class="marketplace-hub-icon"><i class="fa-regular fa-comments"></i></span><div><span class="section-kicker">COMMUNICATION</span><h3>Messages</h3><p>Private professional conversations unlock after a job request is accepted.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="verification.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-shield-halved"></i></span><div><span class="section-kicker">TRUST</span><h3>Verification</h3><p>Request a skill-specific review and keep supporting evidence private.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="marketplace-transactions.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-lock"></i></span><div><span class="section-kicker">SECURITY</span><h3>Payments & Transactions</h3><p>Marketplace transactions are intended to stay inside SkillLearn for transaction protection.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a><a class="marketplace-hub-card" href="help.html"><span class="marketplace-hub-icon"><i class="fa-solid fa-headset"></i></span><div><span class="section-kicker">SUPPORT</span><h3>Help & Safety</h3><p>Get help with marketplace use, trust and safe transactions.</p></div><i class="fa-solid fa-arrow-right marketplace-hub-arrow"></i></a></div></div></section>
+  </main>
+  <script src="app.js" defer></script><script src="ecosystem.js" defer></script>
+</body>
+</html>

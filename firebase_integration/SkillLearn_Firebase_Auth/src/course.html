@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+<title>Skillearn — Course</title><link rel="icon" type="image/png" href="skillearn-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script>
+!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();
+</script>  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body data-page="course">
+<div class="course-page-background" aria-hidden="true"></div>
+<div class="topbar"><div class="container topbar-inner">
+  <span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Learn at your pace.</span>
+  <span>Practical learning. Real skills.</span>
+</div></div>
+
+<header class="header" data-site-header></header>
+
+<main id="courseDetail">
+  <section class="course-welcome-screen">
+    <div class="container course-welcome-inner">
+      <a class="course-back" href="courses.html"><i class="fa-solid fa-arrow-left"></i> Back to courses</a>
+      <div class="course-welcome-visual" id="courseWelcomeVisual">
+        <img id="courseWelcomeImage" src="course-images/graphic-design.svg" alt="">
+        <div class="course-welcome-visual-overlay"></div>
+        <div class="course-welcome-icon"><i id="courseWelcomeIcon" class="fa-solid fa-graduation-cap"></i></div>
+      </div>
+      <span id="courseDetailKicker" class="onboarding-kicker">WELCOME TO YOUR COURSE</span>
+      <h1>Welcome to <span id="courseDetailTitle">Course</span>.<br><em>Let's build your skill.</em></h1>
+      <p id="courseDetailDescription"></p>
+      <div id="courseDetailMeta" class="course-detail-meta"></div>
+      <div class="course-scroll-hint"><span></span> Scroll to choose how you want to learn <i class="fa-solid fa-arrow-down"></i></div>
+    </div>
+  </section>
+
+  <section class="course-mode-section">
+    <div class="container">
+      <div class="course-choice-head">
+        <span class="section-kicker">YOUR LEARNING PATH</span>
+        <h2>Choose how you want to learn.</h2>
+        <p>Choose a separate learning experience: written explanations and illustrations, or independently prepared video tutorials. Video lessons do not copy the written lesson content.</p>
+      </div>
+
+      <div class="course-start-row"><a class="btn btn-primary" href="#" id="courseStartLearning"><i class="fa-solid fa-play"></i> Start learning from Lesson 1</a><a class="btn btn-ghost" href="#" id="courseContinueLearning"><i class="fa-solid fa-arrow-right"></i> Continue learning</a></div>
+
+      <div class="learning-mode-grid">
+        <a class="learning-mode-card active" href="#" data-learning-mode-link="text">
+          <span class="mode-icon"><i class="fa-solid fa-book-open"></i></span>
+          <span class="mode-copy"><strong>Learn with Text & Images</strong><small>Read explanations, study illustrations and examples, then practise what you learned.</small></span>
+          <i class="fa-solid fa-arrow-right mode-arrow"></i>
+        </a>
+        <a class="learning-mode-card" href="#" data-learning-mode-link="video">
+          <span class="mode-icon"><i class="fa-solid fa-circle-play"></i></span>
+          <span class="mode-copy"><strong>Learn with Video</strong><small>Watch step-by-step tutorials and follow the practical demonstrations.</small></span>
+          <i class="fa-solid fa-arrow-right mode-arrow"></i>
+        </a>
+      </div>
+      <section class="course-purchase-summary" aria-labelledby="coursePurchaseHeading">
+        <div><span class="section-kicker">COURSE ACCESS</span><h2 id="coursePurchaseHeading">Try a sample. Unlock the full course.</h2><p>Explore one sample lesson for free. Full lessons, practical challenges and eligible course certificates are available with a time-limited course purchase or an active monthly/annual subscription.</p></div>
+        <a class="btn btn-primary" id="coursePricingLink" href="pricing.html">See purchase options</a>
+      </section>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

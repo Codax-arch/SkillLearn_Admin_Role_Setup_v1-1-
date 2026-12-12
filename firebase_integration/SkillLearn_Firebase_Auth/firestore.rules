@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedInAs(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+    function validOwnProfile(userId) {
+      return signedInAs(userId)
+        && request.resource.data.keys().hasOnly([
+          'uid', 'name', 'email', 'username', 'phone', 'bio',
+          'photo', 'location', 'privacy', 'notifications', 'updatedAt'
+        ])
+        && request.resource.data.uid == userId
+        && request.resource.data.email == request.auth.token.email;
+    }
+    match /users/{userId} {
+      allow read: if signedInAs(userId);
+      allow create: if validOwnProfile(userId);
+      allow update: if validOwnProfile(userId)
+        && resource.data.uid == request.resource.data.uid;
+      allow delete: if false;
+    }
+    // All other collections remain closed until their own rules are designed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

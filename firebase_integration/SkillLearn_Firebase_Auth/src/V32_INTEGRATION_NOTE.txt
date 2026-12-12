@@ -1,0 +1,7 @@
+SkillLearn v32 Integration Note
+Date: 6 October 2026
+
+Bug fixed: The "Teach." heading on the Instructor page remained black in dark mode.
+Fix: Added a direct dark-theme rule for .dad that changes its text color to white.
+Approach: Root-cause CSS fix; no stacked responsive/JavaScript workaround.
+Testing: Static CSS and markup checks passed. Live browser testing was unavailable.

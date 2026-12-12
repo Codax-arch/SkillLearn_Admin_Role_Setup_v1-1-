@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>SkillLearn — Local Video Library</title><link rel="icon" type="image/png" href="skillearn-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .local-video-admin{max-width:980px;margin:0 auto;padding:44px 20px 72px}.local-video-admin h1{margin:.35rem 0}.local-video-admin .intro{max-width:720px;color:var(--text-muted,#777);line-height:1.7}.local-warning{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid #d7a43c;border-radius:14px;background:rgba(220,160,45,.09);margin:22px 0}.local-warning i{margin-top:3px;color:#b87c00}.local-panel{padding:24px;border:1px solid var(--border-color,rgba(120,120,140,.25));border-radius:18px;background:var(--surface,#fff);margin:18px 0}.local-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.local-form-grid label,.local-full label{display:grid;gap:7px;font-weight:600;font-size:.92rem}.local-video-admin input,.local-video-admin select{width:100%;padding:12px;border:1px solid var(--border-color,#d7d7df);border-radius:10px;background:var(--input-bg,transparent);color:inherit}.local-video-admin .local-full{margin-top:16px}.local-check{display:flex!important;grid-template-columns:auto 1fr;align-items:start;gap:10px!important;margin-top:14px;font-weight:500!important}.local-check input{width:auto;margin-top:4px}.local-form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.local-status{margin-top:14px;padding:12px;border-radius:10px;background:rgba(40,150,100,.1)}.local-status[hidden]{display:none}.local-assets{display:grid;gap:12px}.local-asset-row{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:15px;border:1px solid var(--border-color,rgba(120,120,140,.25));border-radius:12px}.local-asset-row p{margin:5px 0;color:var(--text-muted,#777);font-size:.88rem}.local-asset-row .btn{flex-shrink:0}.local-badge{display:inline-flex;padding:4px 8px;border-radius:99px;font-size:.75rem;font-weight:700;background:rgba(40,150,100,.12)}.local-empty{padding:24px;text-align:center;border:1px dashed var(--border-color,#aaa);border-radius:12px;color:var(--text-muted,#777)}@media(max-width:650px){.local-form-grid{grid-template-columns:1fr}.local-panel{padding:18px}.local-asset-row{flex-direction:column}.local-asset-row .btn{width:100%}}
+  </style>
+  <script>!function(){try{var s=JSON.parse(localStorage.getItem('skillearn_account_settings')||'{}'),t=s.theme||'system',d=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme='light'}}();</script>  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body data-page="video-admin">
+  <div class="topbar"><div class="container topbar-inner"><span><i class="fa-solid fa-graduation-cap"></i> SkillLearn development tools</span><a href="courses.html">Return to courses</a></div></div>
+  <header class="header" data-site-header></header>
+  <main class="local-video-admin">
+    <span class="section-kicker">LOCAL DEVELOPMENT TOOL</span>
+    <h1>Lesson video library</h1>
+    <p class="intro">Add test videos to the existing SkillLearn lessons without paying for video hosting. Files stay in this browser on this device, using IndexedDB.</p>
+    <div class="local-warning" role="note"><i class="fa-solid fa-triangle-exclamation"></i><div><strong>Development only — not secure admin access.</strong><br>This local tool has no server authentication. Anyone who can open this page in this browser can manage local videos. Do not publish it as an admin feature or upload private content. Real administrator-only permissions must be enforced by the backend before launch.</div></div>
+    <section class="local-panel">
+      <h2>Add or update a lesson video</h2>
+      <form id="localVideoForm">
+        <div class="local-form-grid">
+          <label for="videoCourse">Course<select id="videoCourse" required><option value="">Choose a course…</option><option>Forex Trading</option><option>Graphic Design</option><option>Video Editing</option><option>Picture Editing</option><option>Web Development</option><option>Microsoft Word</option><option>Microsoft Excel</option><option>Microsoft PowerPoint</option></select></label>
+          <label for="videoLesson">Exact lesson title<input id="videoLesson" required maxlength="180" placeholder="Copy the lesson title exactly"></label>
+          <label for="videoFile">Video file (MP4, WebM or Ogg)<input id="videoFile" type="file" accept="video/mp4,video/webm,video/ogg,.mp4,.webm,.ogv,.ogg" required></label>
+          <label for="captionFile">Caption/subtitle file (optional .vtt)<input id="captionFile" type="file" accept=".vtt,text/vtt"></label>
+          <label for="captionLanguage">Caption language code<input id="captionLanguage" value="en" maxlength="12" placeholder="en"></label>
+          <label for="captionLabel">Caption label<input id="captionLabel" value="English" maxlength="40" placeholder="English"></label>
+        </div>
+        <div class="local-full"><label for="videoOnlyNotes">Video-specific notes (optional)<textarea id="videoOnlyNotes" rows="4" maxlength="5000" placeholder="Add notes written for this video only. The Text & Images lesson content is not copied here."></textarea></label></div>
+        <label class="local-check"><input id="downloadApproved" type="checkbox"><span><strong>Approve video download</strong><br><small>Unchecked by default. Only tick if this specific video is permitted to be downloaded.</small></span></label>
+        <label class="local-check"><input id="publishVideo" type="checkbox" checked><span><strong>Publish in the local learning page</strong><br><small>Uncheck to save it as a draft that learners cannot play.</small></span></label>
+        <div class="local-form-actions"><button class="btn btn-primary" type="submit"><i class="fa-solid fa-floppy-disk"></i> Save to this browser</button><button class="btn btn-ghost" id="clearVideoForm" type="button">Clear form</button></div>
+        <div class="local-status" id="videoAdminStatus" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+    <section class="local-panel"><h2>Videos stored in this browser</h2><p class="intro">These records are local to this browser profile. Clearing browser site data may remove them; keep your original media files elsewhere.</p><div id="localVideoAssets" class="local-assets" aria-live="polite"><div class="local-empty">Loading local video library…</div></div></section>
+  </main>
+  <script src="video-lessons.js"></script><script src="app.js"></script><script src="video-admin.js"></script>
+</body></html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Welcome to Skillearn — Study. Master. Earn.">
+  <title>Skillearn — Welcome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="onboarding.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script>!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();</script>    <link rel="icon" type="image/png" href="skillearn-logo.png">
+  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body class="onboarding-page">
+  <main class="onboarding-shell">
+    <div class="onboarding-top">
+      <a class="brand" href="index.html" aria-label="Skillearn home">
+        <img class="brand-logo" src="skillearn-logo.png" alt="">
+        <span>Skill<span>Learn</span></span>
+      </a>
+      <button id="skipOnboarding" class="skip-button" type="button">Skip</button>
+    </div>
+
+    <section class="onboarding-stage" aria-label="Skillearn introduction">
+      <div class="onboarding-slides" id="onboardingSlides">
+        <article class="onboarding-slide active">
+          <div class="onboarding-visual visual-welcome"><img src="skillearn-logo.png" alt="SkillLearn"></div>
+          <span class="onboarding-kicker">WELCOME TO SKILLEARN</span>
+          <h1>Where your growth<br><span>is our priority.</span></h1>
+          <p>Study. Master. And possibly Earn. <i class="fa-solid fa-face-smile" aria-hidden="true"></i></p>
+        </article>
+
+        <article class="onboarding-slide">
+          <div class="onboarding-visual visual-goal"><span><i class="fa-solid fa-circle-dot" aria-hidden="true"></i></span><span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span><span>+</span></div>
+          <span class="onboarding-kicker">OUR GOAL</span>
+          <h1>Skills should create<br><span>real opportunities.</span></h1>
+          <p>We want to help more people gain practical skills, build confidence and access opportunities for employment, entrepreneurship and financial independence.</p>
+        </article>
+
+        <article class="onboarding-slide">
+          <div class="onboarding-visual visual-growth"><span><i class="fa-solid fa-award" aria-hidden="true"></i></span><span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+          <span class="onboarding-kicker">PERSONAL DEVELOPMENT</span>
+          <h1>Don't just learn a skill.<br><span>Build yourself.</span></h1>
+          <p>Grow your confidence, creativity, problem-solving, communication, discipline, leadership, digital literacy and professional skills along the way.</p>
+        </article>
+
+        <article class="onboarding-slide">
+          <div class="onboarding-visual visual-opportunity"><span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span><span><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>₦</span></div>
+          <span class="onboarding-kicker">OPPORTUNITIES</span>
+          <h1>Learning should<br><span>open doors.</span></h1>
+          <p>Where opportunities are available, Skillearn aims to connect trained learners with work, practical projects, resources and pathways to earn from their skills.</p>
+        </article>
+
+        <article class="onboarding-slide">
+          <div class="onboarding-visual visual-paths"><div><b>Learn</b><small>Build knowledge & skills</small></div><div><b>Instructor</b><small>Teach & build with others</small></div></div>
+          <span class="onboarding-kicker">TWO PATHS</span>
+          <h1>Learn with us.<br><span>Build with us.</span></h1>
+          <p>Choose the experience that fits you from the main navigation: learn practical skills as a learner, or explore the instructor side when you're ready to teach.</p>
+        </article>
+        <article class="onboarding-slide onboarding-preferences-slide">
+          <div class="onboarding-visual visual-growth"><span><i class="fa-solid fa-compass" aria-hidden="true"></i></span><span><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span></div>
+          <span class="onboarding-kicker">PERSONALISE YOUR PATH</span>
+          <h1>Let's build a plan<br><span>that fits you.</span></h1>
+          <p>Choose what you want to achieve. You can change these preferences later.</p>
+          <div class="onboarding-preferences-form">
+            <fieldset id="onboardingGoals"><legend>What are you learning for?</legend><label><input type="checkbox" value="career"> Career or employment</label><label><input type="checkbox" value="freelance"> Freelancing</label><label><input type="checkbox" value="business"> My own business</label><label><input type="checkbox" value="personal"> Personal growth</label></fieldset>
+            <div class="onboarding-preference-fields"><label>Experience level<select id="onboardingExperience"><option value="beginner">I'm new to this</option><option value="some">I know a little already</option><option value="experienced">I have experience</option></select></label><label>First course to explore<select id="onboardingCourse"><option value="">Help me choose</option><option>Forex Trading</option><option>Graphic Design</option><option>Video Editing</option><option>Picture Editing</option><option>Web Development</option><option>Microsoft Word</option><option>Microsoft Excel</option><option>Microsoft PowerPoint</option></select></label><label>Time you can study weekly<select id="onboardingHours"><option value="1-2">1–2 hours</option><option value="3-5" selected>3–5 hours</option><option value="6-10">6–10 hours</option><option value="10+">10+ hours</option></select></label></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="onboarding-bottom">
+      <div class="onboarding-dots" id="onboardingDots" aria-label="Onboarding progress">
+        <button class="dot active" type="button" aria-label="Slide 1"></button>
+        <button class="dot" type="button" aria-label="Slide 2"></button>
+        <button class="dot" type="button" aria-label="Slide 3"></button>
+        <button class="dot" type="button" aria-label="Slide 4"></button>
+        <button class="dot" type="button" aria-label="Slide 5"></button>
+        <button class="dot" type="button" aria-label="Slide 6"></button>
+      </div>
+      <button id="continueOnboarding" class="btn btn-primary btn-large onboarding-continue" type="button">Continue <span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></button>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

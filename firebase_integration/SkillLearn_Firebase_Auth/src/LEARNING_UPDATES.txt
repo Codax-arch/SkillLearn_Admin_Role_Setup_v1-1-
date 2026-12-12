@@ -1,0 +1,37 @@
+Updated: Start Lesson now opens Lesson 1 when using Start learning; Continue learning uses saved progress. Course outline and study area have independent desktop scroll. Non-Forex courses now render populated lesson content using the existing curriculum definitions, with visual references on visual-heavy topics. Existing Forex lesson content remains authoritative.
+
+
+FUNCTIONAL CHALLENGES & PORTFOLIO (2026-09-29):
+- The declared course lesson counts now match the curriculum: 224 lessons/challenges across 8 courses.
+- Forex has a lesson-specific knowledge check for each of its 40 lessons. The other 184 lesson challenges now receive course-specific scenario questions, with explanations and rotating answer positions.
+- Non-Forex text lessons include course-specific workflow guidance, practical exercises and common pitfalls rather than only generic filler.
+- Challenge submissions support a written explanation and optional evidence attachment, and appear in Profile > My Portfolio.
+- Instructor page includes a review queue; saved feedback is displayed on the learner’s portfolio entry.
+- Current implementation stores prototype submissions in browser localStorage and is limited to that browser. See backend/schema.sql and backend/README.md for the secure hosted database migration plan; production multi-device access is not active until hosted authentication and instructor roles are configured.
+
+
+ONBOARDING, DISCOVERY, SUPPORT, SCORING, NOTIFICATIONS & CERTIFICATE FOUNDATION (2026-09-29):
+- Onboarding now captures learning goals, experience, preferred course and weekly study availability.
+- Course discovery searches names, tags and visible descriptions, with Ctrl/Cmd+K shortcut.
+- Added searchable Help & Support FAQs and a local support request flow with clear disclosure that requests are not yet sent to a team.
+- Added notification centre and unread badges; challenge completion, submission and instructor feedback generate in-app notifications.
+- Challenge answer feedback includes a 0/100 or 100/100 score; saved challenge state records quiz correctness and score.
+- Profile no longer displays fabricated certificate/learning counts; it renders real local records. Certificate eligibility requires every course challenge completed, at least 80% average, and a reviewed practical submission.
+- Certificate records are clearly marked preview-only until a secure backend and public verification endpoint are connected. Database schema now includes progress, notifications, support tickets and certificate records.
+- Non-Forex lesson bodies already include core explanation, steps, common pitfalls and practical tasks; content still needs human instructional review before production release.
+
+
+FULL CURRICULUM AUDIT & FIRST REMEDIATION PASS (2026-09-29):
+- Added CURRICULUM_AUDIT_FULL.md and curriculum-audit-matrix.csv with a per-lesson audit register covering all 224 mapped lessons across eight courses.
+- Non-Forex generated lesson pages now state a measurable outcome and course-specific evidence checks; they still require individual authoring and domain review.
+- Corrected challenge order mismatches for Graphic Design and Video Editing to match COURSE_DATA.
+- Forex lessons now show an education/simulation-only notice; repaired known copy defects and removed selected undated/promotional profit claims. Remaining Forex statements and calculations still require source verification.
+- This is a structural audit and first remediation pass, not a claim of independent expert validation or full rewrite of all 224 lessons.
+
+
+2026-09-29 CURRICULUM REWRITE PASS
+- Added exact-title lesson teaching notes for all 224 entries across eight courses, with course/topic-specific explanations, workflow steps, pitfalls and practical tasks.
+- Learning page now loads lesson-content.js before app.js and prioritises exact lesson notes over broad fallback guidance.
+- Forex material remains educational and simulation-only; no live-trading recommendation is provided.
+- Automated checks verify that every catalogue lesson has an exact note and all app/challenge lesson sequences remain aligned.
+- Added 224 exact-title formative questions with answer explanations, keyed to the course and lesson; assessment selection prioritises this bank.

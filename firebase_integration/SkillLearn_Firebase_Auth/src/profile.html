@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+<title>SkillLearn — My Profile</title><link rel="icon" type="image/png" href="skillearn-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="profile.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script>!function(){try{var s=JSON.parse(localStorage.getItem("skillearn_account_settings")||"{}"),t=s.theme||"system",d=t==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.dataset.theme=d}catch(e){document.documentElement.dataset.theme="light"}}();</script>  <link rel="stylesheet" href="future-ui.css">
+</head>
+<body data-page="profile" class="profile-page">
+<div class="topbar"><div class="container topbar-inner"><span><i class="fa-solid fa-user" aria-hidden="true"></i> Your learning identity.</span><span>Build it. Prove it. Own it.</span></div></div>
+<header class="header" data-site-header></header>
+<main>
+<section class="profile-cover"><div class="container">
+  <div class="profile-main-card">
+    <div class="profile-photo-wrap"><div class="profile-photo" data-profile-photo><span>SL</span></div><button class="photo-edit" type="button" data-change-photo>Change photo</button><input id="profilePhotoInput" type="file" accept="image/*" hidden></div>
+    <div class="profile-identity"><span class="section-kicker">YOUR SKILLEARN PROFILE</span><h1 data-profile-name>Learner</h1><strong data-profile-username>@learner</strong><p data-profile-bio>Building my skills one project at a time.</p><div class="profile-pills"><span data-profile-level>LEVEL 1</span><span data-profile-xp>0 XP</span></div><small class="profile-level-progress" data-profile-level-progress>0 / 500 XP to next level</small></div>
+    <div class="profile-score"><strong data-profile-progress>0%</strong><small>Learning progress</small><div class="profile-progress-track" role="progressbar" aria-label="Overall learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-profile-progress-bar style="width:0%"></i></div><small><span data-profile-lessons-completed>0</span> completed · <span data-profile-lessons-remaining>0</span> remaining</small></div>
+  </div>
+</div></section>
+<section class="section profile-content"><div class="container">
+ <div class="profile-tabs"><a href="#overview">Overview</a><a href="#learning">My Learning</a><a href="#portfolio">My Portfolio</a><a href="#achievements">Achievements</a><a href="#certificates">Certificates</a></div>
+ <div class="profile-grid" id="overview">
+  <article class="settings-card"><span class="section-kicker">PERSONAL INFORMATION</span><h2>Tell SkillLearn about you.</h2>
+   <form id="profileForm"><label>Full name<input id="nameInput" type="text"></label><label>Username<input id="usernameInput" type="text"></label><label>Bio<textarea id="bioInput" rows="4" maxlength="180"></textarea></label><button class="btn btn-primary" type="submit">Save changes</button></form>
+  </article>
+  <aside class="learning-summary" id="learning"><span class="section-kicker">LEARNING SNAPSHOT</span><div class="summary-row"><b>Courses completed</b><strong data-summary-courses>0</strong></div><div class="summary-row"><b>Projects submitted</b><strong data-summary-projects>0</strong></div><div class="summary-row"><b>Reviewed projects</b><strong data-summary-reviewed>0</strong></div><div class="summary-row"><b>Certificates</b><strong data-summary-certificates>0</strong></div></aside>
+ </div>
+ <section class="portfolio-section" id="portfolio" aria-labelledby="portfolioTitle">
+  <div class="portfolio-heading"><div><span class="section-kicker">MY PRACTICAL PORTFOLIO</span><h2 id="portfolioTitle">Proof of what you can do.</h2><p>Challenge submissions, project evidence and instructor feedback — all in one place.</p></div><a class="btn btn-ghost" href="professional-portfolio.html">Find a challenge <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="portfolio-stats" id="portfolioStats"><div><strong>0</strong><span>Submissions</span></div><div><strong>0</strong><span>Reviewed</span></div><div><strong>0</strong><span>Skills practised</span></div></div>
+  <div class="portfolio-grid" id="profilePortfolio" aria-live="polite"><div class="portfolio-empty"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><h3>Your portfolio starts here</h3><p>Submit a practical challenge and it will appear here with your work and feedback.</p><a class="btn btn-primary" href="professional-portfolio.html">Manage portfolio</a></div></div>
+ </section>
+ <div class="achievement-strip" id="achievements"><div><span class="section-kicker">ACHIEVEMENTS</span><h2>Keep collecting proof.</h2></div><div class="achievement-list" id="profileAchievements"><span class="achievement-empty">Your earned achievements will appear here.</span></div></div>
+ <div class="account-settings-promo"><div><span class="section-kicker">ACCOUNT SETTINGS</span><h2>Manage your account and experience.</h2><p>Email, password, phone, location, appearance, notifications and privacy now live in their own settings area.</p></div><a class="btn btn-primary" href="account-settings.html">Open Account Settings <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+ <section class="profile-footer-card certificate-section" id="certificates"><div><span class="section-kicker">CERTIFICATES</span><h2 id="certificateHeading">Your certificates</h2><p>Certificates are awarded only after the course assessment and reviewed practical-work criteria are met.</p></div><div id="profileCertificates" class="profile-certificates" aria-live="polite"></div></section>
+</div></section>
+<div class="photo-crop-modal" data-photo-crop-modal aria-hidden="true">
+  <div class="photo-crop-backdrop" data-photo-crop-close></div>
+  <section class="photo-crop-dialog" role="dialog" aria-modal="true" aria-labelledby="photoCropTitle">
+    <div class="photo-crop-head"><div><span class="section-kicker">PROFILE PHOTO</span><h2 id="photoCropTitle">Crop and position your photo</h2><p>Use the square crop frame to remove the edges, then drag, zoom, or rotate until it looks right.</p></div><button type="button" class="photo-crop-close" data-photo-crop-close aria-label="Close photo editor"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+    <div class="photo-crop-stage"><canvas id="photoCropCanvas" width="320" height="320" aria-label="Square profile photo crop area"></canvas><span class="photo-crop-guide" aria-hidden="true"></span></div>
+    <div class="photo-crop-controls">
+      <button type="button" class="crop-control" data-crop-zoom-out aria-label="Zoom out"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+      <input class="crop-zoom" data-crop-zoom type="range" min="1" max="3" step="0.01" value="1" aria-label="Photo zoom">
+      <button type="button" class="crop-control" data-crop-zoom-in aria-label="Zoom in"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+      <button type="button" class="crop-control" data-crop-rotate aria-label="Rotate photo"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i></button>
+      <button type="button" class="crop-reset" data-crop-reset>Reset</button>
+    </div>
+    <div class="photo-crop-actions"><button type="button" class="btn btn-ghost" data-photo-crop-close>Cancel</button><button type="button" class="btn btn-primary" data-photo-crop-save>Use this photo <i class="fa-solid fa-check" aria-hidden="true"></i></button></div>
+  </section>
+</div>
+</main>
+<script src="challenge-data.js" defer></script><script src="app.js" defer></script>
+</body></html>

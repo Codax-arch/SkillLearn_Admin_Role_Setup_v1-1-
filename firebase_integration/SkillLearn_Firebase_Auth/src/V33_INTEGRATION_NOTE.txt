@@ -1,0 +1,17 @@
+SkillLearn v33 Integration Note
+Date: 6 October 2026
+
+Official visual identity decision: the first presented logo concept (S + open book) was selected by the project owner.
+
+Implementation:
+- Replaced the previous rounded-square logo with the selected S + open-book emblem.
+- Integrated the same logo asset across shared header, public footer, authentication pages, onboarding, certificate area and favicon.
+- Updated the existing wordmark styling to match the selected concept: white/dark Skill text with cyan-blue-purple Learn gradient depending on the page theme.
+- Removed the old logo asset and its rounded-square treatment rather than layering another logo system on top.
+
+Testing:
+- app.js syntax: PASS
+- pricing.js syntax: PASS
+- Static logo-reference audit: PASS
+- Transparent logo rendering check: PASS
+- Live browser/device QA: unavailable in this environment.

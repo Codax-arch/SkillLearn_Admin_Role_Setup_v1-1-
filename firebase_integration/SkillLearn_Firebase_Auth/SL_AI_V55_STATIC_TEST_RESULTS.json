@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "SL AI is integrated into the existing authenticated app shell",
+      "result": "PASS"
+    },
+    {
+      "name": "Per-account saved conversations and legacy history migration exist",
+      "result": "PASS"
+    },
+    {
+      "name": "New Chat, recent history, search, restore and delete controls are wired",
+      "result": "PASS"
+    },
+    {
+      "name": "Submission has a duplicate-request lock and Enter handling",
+      "result": "PASS"
+    },
+    {
+      "name": "Processing, error and retry states are tied to request lifecycle",
+      "result": "PASS"
+    },
+    {
+      "name": "No fake AI answer is returned when the provider is missing",
+      "result": "PASS"
+    },
+    {
+      "name": "Images, Schedule and Library states are present and honest",
+      "result": "PASS"
+    },
+    {
+      "name": "Responsive sidebar drawer, safe-area composer and reduced-motion rules exist",
+      "result": "PASS"
+    },
+    {
+      "name": "Course catalogue and existing app entry points remain in source",
+      "result": "PASS"
+    },
+    {
+      "name": "Local HTML script/style/image references resolve",
+      "result": "PASS"
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}

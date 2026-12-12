@@ -1,0 +1,22 @@
+.account-settings-page{background:#fbfbfd}.account-settings-hero{padding:58px 0 28px;background:radial-gradient(circle at 80% 0,rgba(109,69,245,.15),transparent 34%),#fbfbfd}.settings-heading{max-width:760px}.settings-heading h1{font:700 44px "Sora";letter-spacing:-.04em;margin:5px 0 10px}.settings-heading p{color:var(--muted);max-width:650px;font-size:13px}.settings-layout{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:start}.settings-nav{position:sticky;top:98px;padding:8px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 12px 35px rgba(17,19,26,.05)}.settings-nav a{display:block;padding:11px 12px;border-radius:11px;color:var(--muted);font-size:11px;font-weight:800}.settings-nav a:hover,.settings-nav a.active{background:#f1eeff;color:var(--purple)}.settings-stack{display:grid;gap:18px}.account-card{padding:26px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 12px 35px rgba(17,19,26,.05);scroll-margin-top:100px}.account-card h2{font:700 24px "Sora";margin:5px 0 7px}.account-card>p{color:var(--muted);font-size:12px;margin-top:0}.setting-form{display:grid;gap:13px;margin-top:18px}.setting-form label{display:grid;gap:6px;color:var(--muted);font-size:10px;font-weight:800}.setting-form input,.setting-form select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);outline:none}.setting-form input:focus,.setting-form select:focus{border-color:#c7bfff;box-shadow:0 0 0 3px #eeeaff}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}.setting-row:last-child{border-bottom:0}.setting-row strong{font-size:12px}.setting-row small{display:block;color:var(--muted);font-size:10px;margin-top:2px}.setting-row select{width:180px}.setting-toggle{display:flex;align-items:center;gap:9px}.setting-toggle input{width:18px;height:18px;accent-color:var(--purple)}.settings-note{padding:12px;border-radius:12px;background:#f6f3ff;color:#5f4cc4;font-size:11px}.danger-zone{border-color:#f0d7d7}.danger-zone h2{color:#9a4b4b}.settings-back{display:inline-flex;margin-bottom:18px;color:var(--purple);font-size:11px;font-weight:800}@media(max-width:800px){.settings-layout{grid-template-columns:1fr}.settings-nav{position:static;display:flex;overflow:auto;gap:5px}.settings-nav a{white-space:nowrap}.settings-heading h1{font-size:36px}}@media(max-width:560px){.account-card{padding:20px}.setting-row{align-items:flex-start;flex-direction:column}.setting-row select{width:100%}}
+:root[data-theme="dark"] .account-settings-page,
+:root[data-theme="dark"] .account-settings-hero { background:#0f1117; }
+:root[data-theme="dark"] .settings-nav,:root[data-theme="dark"] .account-card { background:#171a21; border-color:#303641; }
+:root[data-theme="dark"] .settings-nav a { color:#a9b0bd; }
+:root[data-theme="dark"] .settings-nav a:hover,:root[data-theme="dark"] .settings-nav a.active { background:#272333; color:#b9aaff; }
+:root[data-theme="dark"] .setting-form input,:root[data-theme="dark"] .setting-form select { background:#11141a; color:#f3f5f8; border-color:#363c47; }
+:root[data-theme="dark"] .settings-note { background:#252137; color:#c0b5ff; }
+
+/* Theme-safe account settings */
+:root[data-theme="dark"] .account-settings-page,
+:root[data-theme="dark"] .account-settings-hero { color:var(--text); background:var(--bg); }
+:root[data-theme="dark"] .settings-nav,
+:root[data-theme="dark"] .account-card { background:var(--surface); color:var(--text); border-color:var(--line); }
+:root[data-theme="dark"] .settings-nav a { color:var(--muted); }
+:root[data-theme="dark"] .settings-nav a:hover,
+:root[data-theme="dark"] .settings-nav a.active { background:#272333; color:#b9aaff; }
+:root[data-theme="dark"] .setting-form label,
+:root[data-theme="dark"] .setting-row strong { color:var(--text); }
+:root[data-theme="dark"] .setting-form input,
+:root[data-theme="dark"] .setting-form select { background:#11141a; color:var(--text); border-color:var(--line); }
+:root[data-theme="dark"] .settings-note { background:#252137; color:#c0b5ff; }

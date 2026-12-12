@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark"><title>SkillLearn — Initial Administrator Setup</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="future-ui.css">
+  <style>
+    .bootstrap-wrap{max-width:680px;margin:9vh auto;padding:28px}
+    .bootstrap-card{padding:clamp(22px,5vw,40px);border:1px solid var(--line,rgba(128,128,128,.25));border-radius:22px;background:var(--surface,rgba(128,128,128,.07))}
+    .bootstrap-card h1{margin:.4em 0}.bootstrap-card p{line-height:1.7}.bootstrap-status{margin-top:18px;padding:14px;border-radius:12px;background:rgba(128,128,128,.1);white-space:pre-wrap}
+    .bootstrap-status[hidden]{display:none}.bootstrap-button{margin-top:18px}
+  </style>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-functions-compat.js"></script>
+  <script src="firebase-config.js"></script>
+</head>
+<body>
+  <main class="bootstrap-wrap"><section class="bootstrap-card">
+    <span class="section-kicker">SECURE ACCOUNT SETUP</span>
+    <h1>Initial SkillLearn administrator</h1>
+    <p>This one-time action asks the SkillLearn backend to assign administrator permissions to the currently signed-in, email-verified account that matches the administrator email configured during deployment.</p>
+    <p><strong>Do not use this page on a public or shared computer.</strong> The backend, not this page, decides whether the account is authorised.</p>
+    <button id="bootstrapButton" class="btn btn-primary bootstrap-button" type="button">Set up this account as administrator</button>
+    <div id="bootstrapStatus" class="bootstrap-status" role="status" aria-live="polite" hidden></div>
+    <p><a href="dashboard.html">Return to SkillLearn</a></p>
+  </section></main>
+  <script>
+    (function(){
+      const button=document.getElementById('bootstrapButton');
+      const status=document.getElementById('bootstrapStatus');
+      const show=(message)=>{status.hidden=false;status.textContent=message;};
+      button.addEventListener('click',async()=>{
+        button.disabled=true;
+        try{
+          if(!window.firebase||!firebase.apps.length) throw new Error('Firebase did not initialise. Check the Firebase scripts and configuration.');
+          const user=firebase.auth().currentUser;
+          if(!user) throw new Error('No Firebase account is signed in in this browser. Sign in to SkillLearn first, then reopen this page.');
+          await user.getIdToken(true);
+          const call=firebase.app().functions('us-central1').httpsCallable('bootstrapFirstAdmin');
+          const result=await call({});
+          await user.getIdToken(true);
+          show((result.data&&result.data.message)||'Administrator setup completed.');
+          button.textContent='Administrator setup completed';
+        }catch(error){
+          console.error('SkillLearn administrator bootstrap failed:',error);
+          show((error&&error.message)||'Setup could not be completed. Check the deployment and account verification.');
+          button.disabled=false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
